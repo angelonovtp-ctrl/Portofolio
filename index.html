@@ -130,6 +130,7 @@
       display: block;
       border-radius: 8px;
       border: 1.5px solid #b8cce2;
+      background: #eef5fc;
     }
     .foto-slot small {
       display: block;
@@ -167,64 +168,8 @@
       border: 1px solid #c5dcf4;
       border-radius: 4px;
     }
-    .sosmed-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin: 10px 0 18px;
-    }
-    .sosmed-kartu {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      padding: 11px 13px;
-      background: #f8fafd;
-      border: 1.5px dashed #aac2dc;
-      border-radius: 6px;
-      text-decoration: none;
-      color: var(--teks);
-      transition: border-color .15s, background .15s;
-    }
-    .sosmed-kartu:hover {
-      border-style: solid;
-      border-color: var(--aksen);
-      background: #f0f6fd;
-    }
-    .sosmed-label {
-      font-size: 11.5px;
-      font-family: Consolas, monospace;
-      font-weight: 700;
-      color: var(--aksen);
-      text-transform: uppercase;
-    }
-    .sosmed-isi {
-      font-size: 13px;
-      color: var(--redup);
-      font-family: Consolas, monospace;
-      word-break: break-all;
-    }
     ul { margin: 6px 0 14px; padding-left: 20px; }
     li { margin-bottom: 5px; }
-    figure {
-      margin: 14px 0 10px;
-      padding: 10px;
-      background: #f8fafc;
-      border: 1px solid var(--garis);
-      border-radius: 6px;
-    }
-    figure img {
-      display: block;
-      width: 100%;
-      max-height: 430px;
-      object-fit: cover;
-      border-radius: 4px;
-    }
-    figcaption {
-      margin-top: 8px;
-      font-size: 12px;
-      color: var(--redup);
-      font-family: Consolas, monospace;
-    }
     .aksi {
       display: flex;
       flex-wrap: wrap;
@@ -258,11 +203,10 @@
       .profil-grid { flex-direction: column; align-items: flex-start; }
       .foto-slot { flex: none; width: 100%; }
       .foto-slot img { width: 140px; height: 140px; }
-      .sosmed-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
       h1 { animation: none; border-right-color: transparent; }
-      .kontrol span, button, .tombol-link, nav.menu a, .sosmed-kartu { transition: none; }
+      .kontrol span, button, .tombol-link, nav.menu a { transition: none; }
     }
   </style>
 </head>
@@ -283,15 +227,16 @@
     <main>
       <h1 style="--panjang-judul: 21ch;">Portofolio IT &amp; Setup</h1>
 
-      <!-- Ganti [NAMA LENGKAP KAMU], peran, bio, dan file di assets/foto-profil-kosong.svg -->
-      <div class="foto-slot">
-      <img src="assets/foto-profil.jpg" alt="Foto profil">
-      <small>assets/foto-profil.jpg</small>
-      </div>
-      <div class="identitas">
+      <section class="profil-grid" aria-label="Profil singkat">
+        <div class="foto-slot">
+          <!-- Pastikan file foto berada di folder assets/foto-profil.jpg (atau sesuaikan nama filenya) -->
+          <img src="assets/foto-profil.jpg" alt="Foto profil">
+          <small>assets/foto-profil.jpg</small>
+        </div>
+        <div class="identitas">
           <h2 class="nama-it">Angelo Novtricius Tarru' Pauang</h2>
-          <p class="peran-it">Mahasiswa IT • Web &amp; Hardware Enthusiast</p>
-          <p>Tertarik pada pengembangan web dasar, pengaturan meja kerja, bermain game, serta perawatan dan modding keyboard magnet.</p>
+          <p class="peran-it">Mahasiswa IT • Web &amp; Hardware&Gaming Enthusiast</p>
+          <p>Tertarik pada pengembangan web dasar, pengaturan meja (desk setup), bermain game, serta perawatan dan mod keyboard megnetic TKL.</p>
           <div class="chip-list">
             <span class="chip">HTML &amp; CSS</span>
             <span class="chip">Desk Setup</span>
@@ -303,7 +248,7 @@
 
       <h2>Fokus Halaman Portofolio</h2>
       <ul>
-        <li><strong>Profil &amp; Beranda (index.html):</strong> Ringkasan identitas IT, slot foto pribadi, dan bidang minat utama.</li>
+        <li><strong>Profil &amp; Beranda (index.html):</strong> Ringkasan identitas IT, foto profil, dan bidang minat utama.</li>
         <li><strong>Setup &amp; Gear (setup.html):</strong> Dokumentasi meja kerja, laptop, periferal, dan setup gaming harian.</li>
         <li><strong>Keyboard TKL (keyboard.html):</strong> Catatan pembersihan, pengecekan switch dan stabilizer, serta tautan akun di halaman akhir.</li>
       </ul>
