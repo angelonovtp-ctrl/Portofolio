@@ -117,14 +117,17 @@
     }
     .sosmed-kartu {
       display: flex;
-      flex-direction: column;
-      gap: 3px;
-      padding: 11px 13px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
       background: #f8fafd;
       border: 1.5px solid #aac2dc;
       border-radius: 6px;
       text-decoration: none;
       color: var(--teks);
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      font-size: 13px;
       transition: border-color .15s, background .15s, transform .15s;
     }
     .sosmed-kartu:hover {
@@ -133,17 +136,13 @@
       transform: translateY(-1px);
     }
     .sosmed-label {
-      font-size: 11.5px;
-      font-family: Consolas, monospace;
-      font-weight: 700;
       color: var(--aksen);
       text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
-    .sosmed-isi {
-      font-size: 13px;
-      color: var(--redup);
-      font-family: Consolas, monospace;
-      word-break: break-all;
+    .sosmed-panah {
+      color: var(--aksen);
+      font-size: 14px;
     }
     ul { margin: 6px 0 14px; padding-left: 20px; }
     li { margin-bottom: 5px; }
@@ -237,17 +236,17 @@
 
       <h2>Tautan &amp; Akun</h2>
       <section class="sosmed-grid" aria-label="Tautan Instagram, Discord, dan Steam">
-        <a class="sosmed-kartu" href="https://www.instagram.com/angelo_n416/" target="_blank" rel="noopener noreferrer">
+        <a class="sosmed-kartu" href="https://www.instagram.com/angelo_n416/" target="_blank" rel="noopener noreferrer" aria-label="Buka Instagram">
           <span class="sosmed-label">Instagram</span>
-          <span class="sosmed-isi">@angelo_n416</span>
+          <span class="sosmed-panah">&rarr;</span>
         </a>
-        <a class="sosmed-kartu" href="https://discord.com/users/siusnut" target="_blank" rel="noopener noreferrer">
+        <a class="sosmed-kartu" href="https://discord.com/users/siusnut" target="_blank" rel="noopener noreferrer" aria-label="Buka Discord">
           <span class="sosmed-label">Discord</span>
-          <span class="sosmed-isi">siusnut</span>
+          <span class="sosmed-panah">&rarr;</span>
         </a>
-        <a class="sosmed-kartu" href="https://steamcommunity.com/id/Stickkingwolf/" target="_blank" rel="noopener noreferrer">
+        <a class="sosmed-kartu" href="https://steamcommunity.com/profiles/76561199344778258/" target="_blank" rel="noopener noreferrer" aria-label="Buka Steam">
           <span class="sosmed-label">Steam</span>
-          <span class="sosmed-isi">steamcommunity.com/id/76561199344778258/</span>
+          <span class="sosmed-panah">&rarr;</span>
         </a>
       </section>
 
